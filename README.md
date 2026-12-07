@@ -1,13 +1,20 @@
-- 👋 Hi, I’m @ElizianeMota
-- 👀 I’m interested in training data analysis and programming.
-- 🌱 I’m currently learning programming and data analysis. I’m now in the first semester of my ADS (Analysis and Development of Systems) course at Cesar School.
-- 💞️ I’m looking to collaborate on anyone open to teaching and helping.
-- 📫 How to reach me through about email:elizianemota@hotmail.com
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I love oriental culture.
+# Olá, eu sou a Eliziane Mota 👋
 
-<!---
-ElizianeMota/ElizianeMota is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-              
+**Analista de RH | Talent Acquisition & People Analytics | Recife/PE**
+
+Uno gestão de pessoas e dados para ajudar empresas a contratar melhor e reter quem importa. Vim de 8 anos no setor financeiro (Santander e Itaú), migrei para o RH e hoje estudo desenvolvimento de sistemas para levar análise de dados às decisões sobre pessoas.
+
+📊 **Na Lucre Recursos Humanos:** 90% de retenção após 6 meses em vagas estratégicas · tempo de preenchimento de vagas 35% menor (55 → 36 dias) · desistência de candidatos 40% menor
+
+🎓 MBA em Gestão de Pessoas (USP/Esalq) · Análise e Desenvolvimento de Sistemas (CESAR School) · Administração (UFRPE)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+🔭 **Em construção:** Dashboard de Turnover em Power BI e um diagnóstico de turnover para PMEs com dados pseudonimizados (LGPD).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-eliziane--mota-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eliziane-mota/)
+[![Email](https://img.shields.io/badge/Email-elizianemota%40hotmail.com-D14836?logo=gmail&logoColor=white)](mailto:elizianemota@hotmail.com)
